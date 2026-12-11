@@ -19,55 +19,34 @@ This is an academic project (M.Sc. Information Technology – Iconic Open Univer
 - Qualifications
 - System Management / Administration
 
-## Technology Stack
-- **Backend**: PHP (plain PHP, no framework)
-- **Database**: MySQL / MariaDB
-- **Frontend**: HTML, CSS, JavaScript (Bootstrap recommended)
-- **Server**: Apache (with mod_rewrite)
+The application provides a centralized platform for managing employee information, timesheets, leave applications, attendance, employment contracts, and other personnel administration activities.
 
-## Folder Structure
+## Features Implemented
+- User Authentication and Role-Based Access Control
+- Administrator Dashboard
+- Employee Registration and Records Management
+- Department Management
+- Supervisor Assignment (Individual and Department-level)
+- Attendance Management
+- Leave Management
+- Timesheet Entry, Submission, and Supervisory Review
+- Academic Records and Professional Certificates Management
+- Employment Contract Management
+- Contract Letter Generation
+- Reporting
 
-```
-AHSF-HRIS/
-├── assets/                 # CSS, JS, images, logos
-├── config/                 # Database and application configuration
-├── database/               # SQL schema and migration files
-├── includes/               # Reusable PHP components (header, footer, auth, etc.)
-├── documentation/          # Project documentation, screenshots, diagrams
-├── uploads/                # Employee documents (protected)
-├── modules/                # Feature modules
-│   ├── employees/
-│   ├── attendance/
-│   ├── leave/
-│   ├── timesheets/
-│   ├── contracts/
-│   ├── qualifications/
-│   └── management/
-├── index.php
-├── login.php
-└── logout.php
-```
+## Technologies Used
+- **Backend:** PHP
+- **Database:** MySQL
+- **Frontend:** HTML, CSS, JavaScript
+- **Development Environment:** XAMPP
+- **Hosting (Testing):** InfinityFree
 
-## Setup Instructions
-
-1. Clone or download this repository.
-2. Create a MySQL database (e.g., `ahsf_hris`).
-3. Import the schema:
-   ```sql
-   mysql -u root -p ahsf_hris < database/schema.sql
-   ```
-4. Update database credentials in `config/db.php`.
-5. Point your web server document root to this folder (or place it in `htdocs` / `www`).
-6. Ensure the `uploads/` folder is writable by the web server but not publicly accessible (`.htaccess` is already included).
-
-## Default Login (after setup)
-- Create an admin user manually in the `users` table after importing the schema, or add a registration/seed script later.
-
-## Security Notes
-- Never commit real database credentials.
-- Keep `uploads/` protected.
-- Use prepared statements for all database queries.
-- Implement proper session management and role-based access control.
+## System Architecture
+The system follows a three-tier client-server architecture:
+- **Presentation Layer** – Web interface (HTML, CSS, JavaScript)
+- **Application Layer** – PHP scripts
+- **Database Layer** – MySQL
 
 ## License
 
@@ -75,6 +54,8 @@ This project is licensed under the MIT License – see the [LICENSE](LICENSE) fi
 
 ---
 
-**Author**: [Your Name]  
+**Abdulwasiu Abdulrauf**  
+Iconic Open University  
+2026
 **Institution**: Iconic Open University  
 **Year**: 2026
